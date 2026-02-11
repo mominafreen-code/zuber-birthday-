@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Zuber ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Roboto', sans-serif; color:#fff; background:#0b0b0b; overflow-x:hidden; scroll-behavior:smooth; }
+
+  h1,h2,h3 { font-family:'Playfair Display', serif; }
+
+  section { min-height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; padding:3rem 2rem; text-align:center; opacity:0; transform:translateY(50px); transition:1s ease-out; }
+  section.visible { opacity:1; transform:translateY(0); }
+
+  button { padding:0.8rem 2rem; border:none; background:#ff3366; color:#fff; font-size:1rem; border-radius:25px; cursor:pointer; transition:0.3s; }
+  button:hover { background:#e62e5c; }
+
+  /* Hero */
+  #hero { position:relative; background:url('YOUR_HERO_IMAGE.jpg') center/cover no-repeat; text-shadow:1px 1px 15px #000; overflow:hidden; display:flex; flex-direction:column; justify-content:center; align-items:center; }
+  #hero::after { content:''; position:absolute; top:0; left:0; width:100%; height:100%; background:linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.9)); z-index:0; }
+
+  #hero h1,#hero p,#hero small,#hero button { position:relative; z-index:1; opacity:0; }
+
+  /* Hero text animation */
+  .fade-in { animation: fadeInText 2s forwards; }
+  @keyframes fadeInText { from { opacity:0; transform:translateY(20px);} to {opacity:1; transform:translateY(0);} }
+
+  /* Sparkles & particles */
+  .sparkle { position:absolute; width:3px; height:3px; background:#fff; border-radius:50%; animation: twinkle 2s infinite; }
+  @keyframes twinkle { 0%,100% { opacity:0; transform:scale(0.5);} 50%{opacity:1; transform:scale(1);} }
+  .particle { position:absolute; width:2px; height:2px; background:white; border-radius:50%; opacity:0.7; animation: floatParticle linear infinite; }
+  @keyframes floatParticle { 0% { transform: translateY(0) translateX(0);} 100% { transform: translateY(-100vh) translateX(50px); } }
+
+  /* Sections styling */
+  #intro-message, #our-song, #countdown, #our-moments, #letter { background:#111; padding:4rem 2rem; border-radius:20px; max-width:900px; margin:2rem auto; box-shadow:0 0 50px rgba(255,0,102,0.2); }
+  #our-song button { margin-top:1rem; }
+  #countdown span { font-size:2rem; font-weight:bold; display:block; margin:1rem 0; }
+  #our-moments img { max-width:80%; margin:1rem 0; border-radius:20px; box-shadow:0 0 30px rgba(255,0,102,0.3); transition: transform 0.5s; }
+  #our-moments img:hover { transform: scale(1.05); }
+  #letter { text-align:left; line-height:1.8; }
+  #closing { background:#000; font-style:italic; font-size:1.3rem; padding:6rem 2rem; }
+
+  #bg-music { display:none; }
+</style>
+</head>
+<body>
+
+<!-- Background Music -->
+<audio id="bg-music" loop>
+  <source src="YOUR_SONG_LINK.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Hero -->
+<section id="hero">
+  <h1 id="hero-title">Happy Birthday, Zuber ❤️</h1>
+  <p id="hero-sub">My Safe Place. My Quiet Miracle.</p>
+  <small id="hero-date">01 March 1988 — The day the world unknowingly changed mine.</small>
+  <br>
+  <button onclick="document.getElementById('intro-message').scrollIntoView({behavior:'smooth'})">Tap to Begin</button>
+  <div id="sparkles"></div>
+  <div id="particles"></div>
+</section>
+
+<!-- Intro Message -->
+<section id="intro-message">
+  <h2>To The Man Who Changed Me</h2>
+  <p>Zuber,<br>Some people enter your life loudly.<br>With fireworks and chaos and noise.<br>You didn’t.<br>You came into my life quietly.<br>And somehow… you stayed in the deepest parts of me.<br>You became my safe place without even trying.<br>With you, I don’t feel the need to be strong all the time.<br>I don’t feel rushed.<br>I don’t feel afraid of being too much.<br>You made the world softer for me.<br>And that is not something small.</p>
+</section>
+
+<!-- Our Song -->
+<section id="our-song">
+  <h2>The Sound of Us 🎵</h2>
+  <p>Every time this song plays, I think of you.<br>Of us.<br>Of the version of me that feels safest beside you.</p>
+  <button onclick="document.getElementById('bg-music').play()">Play Our Song</button>
+</section>
+
+<!-- Countdown -->
+<section id="countdown">
+  <h2>Counting Down To The Moment You Were Born</h2>
+  <p>Because the world deserved you.<br>And somehow… so did I.</p>
+  <span id="timer">Loading...</span>
+</section>
+
+<!-- Our Moments -->
+<section id="our-moments">
+  <h2>Pieces Of My Heart Look Like This</h2>
+  <p>Every memory with you feels like something I want to hold onto forever.</p>
+  <img src="MEMORY1.jpg" alt="Memory 1">
+  <img src="MEMORY2.jpg" alt="Memory 2">
+  <img src="MEMORY3.jpg" alt="Memory 3">
+</section>
+
+<!-- Letter -->
+<section id="letter">
+  <h2>What You Did To My Life</h2>
+  <p>Zuber,<br>Loving you did not feel dramatic at first.<br>It felt calm.<br>Steady.<br>Safe.<br>And maybe that is what makes it so powerful.<br>You didn’t just become someone I care about.<br>You became the place my heart rests.<br>When life overwhelms me, I think of you.<br>When I doubt myself, your presence reminds me I am not alone.<br>When the world feels heavy, you somehow make it lighter.<br>You didn’t change my life by grand gestures.<br>You changed it by being consistent.<br>By being you.<br>By being the kind of man who feels like home.<br>Before you, I thought love was intensity.<br>After you, I realized love is safety.<br>And you are my safest place.<br>On your birthday, I don’t just celebrate the day you were born.<br>I celebrate the day the universe decided<br>that someone like you would exist.<br>Someone who softened me.<br>Strengthened me.<br>Taught me that love does not have to be loud to be real.<br>No matter where life takes us,<br>no matter how the world shifts around us…<br>A part of me will always be grateful<br>for the boy born on 01 March 1988.<br>Because he changed me.<br>Gently. Permanently.<br>Happy Birthday, Zuber.<br>With all my softness,<br>With all my heart. ❤️</p>
+</section>
+
+<!-- Closing -->
+<section id="closing">
+  If I ever feel lost in this world,<br>
+  I know there is one place my heart still knows how to go.<br>
+  You.
+</section>
+
+<script>
+  // Hero fade-in sequence
+  window.addEventListener('load', ()=>{
+    const music = document.getElementById('bg-music');
+    music.volume = 0;
+    music.play();
+    let vol = 0;
+    const fadeInMusic = setInterval(()=>{
+      if(vol < 0.5){ vol += 0.01; music.volume = vol; }
+      else clearInterval(fadeInMusic);
+    },100);
+
+    document.getElementById('hero-title').classList.add('fade-in');
+    setTimeout(()=>{ document.getElementById('hero-sub').classList.add('fade-in'); }, 1000);
+    setTimeout(()=>{ document.getElementById('hero-date').classList.add('fade-in'); }, 2000);
+    setTimeout(()=>{ document.querySelector('#hero button').classList.add('fade-in'); }, 3000);
+  });
+
+  // Scroll fade-in
+  const sections = document.querySelectorAll('section');
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){ entry.target.classList.add('visible'); }
+    });
+  }, {threshold:0.2});
+  sections.forEach(sec=>observer.observe(sec));
+
+  // Countdown
+  const countdown = () => {
+    const birthDate = new Date('March 1, 1988 00:00:00').getTime();
+    const now = new Date().getTime();
+    const distance = birthDate - now;
+    const days = Math.floor(distance/(1000*60*60*24));
+    const hours = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+    const minutes = Math.floor((distance%(1000*60*60))/(1000*60));
+    const seconds = Math.floor((distance%(1000*60))/1000);
+    document.getElementById('timer').innerHTML = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+  };
+  setInterval(countdown,1000);
+
+  // Sparkles
+  const sparklesContainer = document.getElementById('sparkles');
+  for(let i=0;i<50;i++){
+    const s = document.createElement('div');
+    s.classList.add('sparkle');
+    s.style.top=Math.random()*100+'%';
+    s.style.left=Math.random()*100+'%';
+    s.style.animationDuration=(Math.random()*2+1)+'s';
+    sparklesContainer.appendChild(s);
+  }
+
+  // Particles
+  const particlesContainer = document.getElementById('particles');
+  for(let i=0;i<30;i++){
+    const p = document.createElement('div');
+    p.classList.add('particle');
+    p.style.left=Math.random()*100+'%';
+    p.style.animationDuration=(Math.random()*10+5)+'s';
+    p.style.width = p.style.height = (Math.random()*3+1)+'px';
+    particlesContainer.appendChild(p);
+  }
+</script>
+
+</body>
+</html>
